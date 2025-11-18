@@ -43,7 +43,7 @@ function App() {
   function Home() {
     return (
       <div>
-        <h1>Do Tung's Blog</h1>
+        <h1>My Blog</h1>
         <p>Welcome to my Blog</p>
       </div>
     )
